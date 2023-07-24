@@ -1,7 +1,7 @@
 Set a setting using
-<pre lang="hbs">SET {{id}} {{value}}</pre>
+<pre lang="hbs">CML B1 {{id}} {{value}}</pre>
 Retrieve settings using
-<pre lang="hbs">GET {{id}}</pre>
+<pre lang="hbs">CML B2 {{id}}</pre>
 
 ## Setting IDs
 
