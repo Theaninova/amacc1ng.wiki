@@ -1,3 +1,13 @@
+# Settings
+
+Settings are accessed using the `VAR` prefix.
+
+
+
+Setting parameters and layout data is stored in the program memory. **This means there's a limit of as low as 10,000 writes**. Excessive commits can degrade the hardware prematurely.
+
+Settings begin with a `VAR` command, followed by
+
 Set a setting using
 <pre lang="hbs">CML B1 {{id}} {{value}}</pre>
 Retrieve settings using
@@ -25,3 +35,10 @@ Retrieve settings using
 | `enableChording` | `0x28` | |
 | `charKillerToggle` | `0x29` | |
 | `charCounterKiller` | `0x2a` | |
+
+# Layout
+
+Get a layout assignment
+<pre lang="hbs">CML B3 {{layer}} {{value}}</pre>
+Set a layout assignment
+<pre lang="hbs">CML B4 {{layer}}</pre>
