@@ -1,0 +1,1 @@
+Plugins can be written in JavaScript in the [built-in editor](https://dotio.theaninova.de/plugin/)
